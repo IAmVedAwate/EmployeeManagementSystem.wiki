@@ -11,7 +11,7 @@ This Employee Management System is a web application developed using ASP.NET MVC
 
 **CRUD Operations:** Implements CRUD operations for managing employee and department data efficiently.
 
-**List of Employees: **Displays a comprehensive list of all employees with their basic information.
+**List of Employees:** Displays a comprehensive list of all employees with their basic information.
 
 **Individual Employee View:** Enables viewing detailed information of each employee individually.
 ## Technologies Used
